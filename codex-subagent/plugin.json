@@ -1,0 +1,12 @@
+{
+  "name": "codex-subagent",
+  "displayName": "Codex Subagent",
+  "version": "1.0.9",
+  "description": "Orchestrate local OpenAI Codex models as stateful subagents via codex app-server MCP with a God-view conversation Codex Monitor UI (project-grouped sidebar, full Antigravity <-> Codex prompts & trace, live quota, network-stall alerts, compaction tracking).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List available local Codex models and Codex Desktop projects",
+    "Delegate an Abaqus/MATLAB FEM task to a specific Codex model, verify the output, and continue on the same thread for follow-ups",
+    "Use a Codex model to polish a paper section, inspect the diff against scientific claims, and iterate until ready"
+  ]
+}

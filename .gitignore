@@ -1,0 +1,10 @@
+.env
+.env.*
+.privacy-deny
+auth.json
+threads_meta.json
+logs/
+node_modules/
+*.log
+*.bak
+*.zip
